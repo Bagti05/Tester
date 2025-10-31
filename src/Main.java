@@ -199,6 +199,6 @@ class Library {
      */
     private void printLibraryInfo() {
         System.out.println("Library Name: " + name);
-        System.out.println("Address: " + address);
+        System.out.println("Address: " + address);//perbaikan
     }
 }
